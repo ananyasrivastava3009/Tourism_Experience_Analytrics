@@ -1,0 +1,10 @@
+Dataset,Rows,Columns,Missing_Values,Duplicate_Rows
+City.xlsx,9143,3,1,0
+Continent.xlsx,6,2,0,0
+Country.xlsx,165,3,0,0
+Item.xlsx,30,5,0,0
+Mode.xlsx,6,2,0,0
+Region.xlsx,22,3,0,0
+Transaction.xlsx,52930,7,0,0
+Type.xlsx,17,2,0,0
+User.xlsx,33530,5,4,0
